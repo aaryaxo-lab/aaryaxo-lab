@@ -1,8 +1,7 @@
 <h1 align="center">👋 Hi, I'm Aarya Bhore!</h1>
 <p align="center"><b>🚀 Welcome to My Lab Container!</b></p>
 
-![Uploading girl.gif.gif…]()
-
+"C:\Users\aarya\Downloads\girl.gif.gif"
 
 ## 📌 About Me
 
