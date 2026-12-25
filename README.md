@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Aarya Bhore!</h1>
 <p align="center"><b>🚀 Welcome to My Lab Container!</b></p>
 
-<p align="center"><img src="./girl.gif" alt="Pixel art girl gaming in her room" width="100%" /></p>
+<p align="center"><img src="./download.gif" alt="Pixel art girl gaming in her room" width="100%" /></p>
 
 ## 📌 About Me
 
