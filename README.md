@@ -41,14 +41,6 @@
 
 I believe technology has the power to transform ideas into solutions that can make a difference in the world.
 
-### ⚡ A Little About Me
-- 🎓 AI & DS Engineering Student
-- 🔍 Curious Mind | Creative Thinker
-- 💻 Always Exploring New Technologies
-- 🎮 Gaming & Interactive Projects
-- 🏥 Interested in Healthcare Innovation
-- 🚀 Learning Something New Every Day
-
 ## 🛠️ Tools & Technologies
 <p align="center">
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="Visual Studio Code" />
