@@ -1,4 +1,4 @@
-##👋 Hi, I'm Aarya Bhore!
+👋 Hi, I'm Aarya Bhore!
 
 ## 📌 About Me
  
