@@ -1,5 +1,3 @@
-<img align="right" alt="coding" width="400" src=https://community.aseprite.org/t/i-made-a-pixel-art-lofi-vibe-bimbozaum/20651>
-
 👋 Hi, I'm Aarya Bhore!
 
 ## 📌 About Me
