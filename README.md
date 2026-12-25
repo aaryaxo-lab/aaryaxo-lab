@@ -1,3 +1,5 @@
+<p align="center"><img src="./girl.gif" alt="Girl animation banner" width="100%" /></p>
+
 👋 Hi, I'm Aarya Bhore!
 
 ## 📌 About Me
