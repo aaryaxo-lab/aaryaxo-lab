@@ -1,4 +1,4 @@
-<p align="center"><img src="C:\Users\aarya\Downloads\download.gif" animation banner" width="100%" /></p>
+<img align="right" alt="coding" width="400" src=https://pin.it/3OwmiErii>
 
 👋 Hi, I'm Aarya Bhore!
 
